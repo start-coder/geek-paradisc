@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails | Pack TOUT INCLUS (7500 FCFA)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+   <link rel="icon" type="image/svg+xml" href="geek-paradise-logo(1).svg">
+    
+    <style>
+        /* --- Styles de Base : Thème OR LUXE (TOUT INCLUS) --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;900&display=swap');
+        
+        :root {
+            --color-primary: #FFD700; /* OR ÉLECTRIQUE / LUXE */
+            --color-accent: #c9003c; /* Rouge Vente (Utilisé pour l'impact) */
+            --color-background: #0d0d1e; 
+            --color-card: #1a1a36; 
+            --color-text: #ffffff;
+            --color-light-text: #ccc;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-background);
+            color: var(--color-text);
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 768px;
+            margin: 0 auto;
+            padding: 30px 0;
+        }
+
+        /* --- En-tête de la Page (Accentuation sur le statut VIP) --- */
+        .header-detail {
+            background: linear-gradient(145deg, #1a1a36, #333300); /* Gradient Or/Sombre */
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--color-primary); /* Ligne Or */
+            margin-bottom: 40px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+            border-radius: 10px;
+        }
+
+        .header-detail h1 { font-size: 1.2em; color: var(--color-primary); margin-bottom: 5px; font-weight: 900; }
+        .header-detail h2 { font-size: 1.0em; color: var(--color-text); margin-bottom: 25px; font-weight: 600; }
+
+        /* --- Prix et Durée (Pour justifier le prix) --- */
+        .price-box {
+            background-color: var(--color-accent);
+            color: #ffffff;
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 700;
+            height: 60px;
+            box-shadow: 0 4px 12px rgba(255, 215, 0, 0.6);
+        }
+        .price-value { font-size: 0.9em; font-weight: 900; display: block; color: var(--color-primary); line-height: 1.1; }
+
+        /* --- Section Image Produit & Compatibilité --- */
+        .product-image-section { padding: 20px 0; background-color: var(--color-card); border-radius: 10px; margin-bottom: 40px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4); }
+        .product-image-section img { max-width: 90%; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); border: 2px solid var(--color-primary); }
+        .product-image-section p { font-size: 0.9em; color: var(--color-light-text); margin-top: 15px; }
+        
+        /* --- Compatibilité (Design approuvé avec icônes) --- */
+        .compatibility-section { padding: 20px 0; margin-bottom: 40px; }
+        .compatibility-section h3 { color: var(--color-primary); font-size: 1.2em; margin-bottom: 30px; font-weight: 800; }
+        .device-grid { display: flex; justify-content: space-between; gap: 15px; padding: 0 10px; flex-wrap: wrap; }
+        
+        .device-item {
+            flex: 1 1 30%; 
+            background-color: #1a1a36; 
+            padding: 20px 10px;
+            border-radius: 15px; 
+            border: 2px solid #9933FF; /* Bordure Violette */
+            transition: transform 0.2s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+        .device-item:hover { transform: scale(1.03); }
+        
+        .device-icon { font-size: 3em; color: var(--color-primary); margin-bottom: 10px; } /* Icônes en OR */
+
+        .device-item p { font-size: 1em; font-weight: 600; margin: 5px 0; color: var(--color-text); }
+        .device-item .small-text { font-size: 0.8em; color: #999; margin-top: 5px; }
+
+
+        /* --- Corps des Détails (Caractéristiques) --- */
+        .feature-section { padding: 40px 0 20px; text-align: left; }
+        .feature-section h3 { font-size: 1.2em; color: var(--color-primary); text-align: center; margin-bottom: 30px; border-bottom: 2px solid var(--color-accent); padding-bottom: 10px; }
+        
+        .feature-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+        @media (min-width: 600px) { .feature-grid { grid-template-columns: 1fr 1fr; } }
+
+        .feature-item { 
+            background-color: var(--color-card); padding: 20px; border-radius: 10px; 
+            border-left: 5px solid var(--color-primary); /* Barre OR */
+            transition: transform 0.2s, box-shadow 0.2s; 
+        }
+        .feature-item:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); }
+
+        .feature-icon { font-size: 2em; color: var(--color-primary); margin-bottom: 10px; }
+        .feature-text strong { color: var(--color-text); font-weight: 700; display: block; font-size: 1.1em; margin-bottom: 5px; }
+        .feature-text p { margin: 0; font-size: 0.9em; color: var(--color-light-text); }
+
+        /* --- Zone de Vente Finale (CTA) --- */
+        .cta-detail { text-align: center; padding: 40px 20px; background-color: var(--color-card); border-radius: 15px; margin-top: 40px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6); }
+        .cta-detail h3 { color: var(--color-primary); font-size: 1.2em; margin-bottom: 25px; font-weight: 800; }
+        
+        .btn-buy-large, .btn-whatsapp-large {
+            display: block;height: 25px; width: 60%; max-width: 380px; padding: 16px 25px; font-size: 0.7em; font-weight: 900; border-radius: 50px; text-decoration: none; margin: 15px auto; transition: transform 0.2s;
+        }
+        .btn-buy-large { 
+            background-color: var(--color-primary); /* OR */
+            color: #1a1a36; /* Texte sombre sur OR */
+            border: 3px solid var(--color-accent); /* Cadre Rouge */
+        }
+        .btn-buy-large:hover { background-color: #e6c500; transform: translateY(-3px); }
+        .btn-whatsapp-large { background-color: #25D366; color: #ffffff; border: 3px solid #ffffff; }
+        .return-link { color: var(--color-light-text); font-size: 0.9em; margin-top: 25px; display: block; }
+        .return-link a { color: var(--color-primary); text-decoration: none; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header-detail">
+            <h1>Le Pass VIP Ultime. Netflix/Disney+/Prime VOD ET les 5000 chaînes internationales (Canal+ inclus)</h1>
+            <h2>Pack Super Premium : VOD + TV Monde pour 1 an !</h2>
+            <div class="price-box">
+                Prix Spécial : 
+                <span class="price-value">7500 FCFA</span>
+                / 12 Mois
+            </div>
+        </div>
+
+        <div class="product-image-section">
+            <img src="affiche publicitaire.jpeg" alt="Image du Pack Tout Inclus">
+            <p>Obtenez le meilleur des deux mondes : Streaming et Télévision Mondiale en Direct !</p>
+        </div>
+        
+        <div class="compatibility-section">
+            <h3>Regardez où vous voulez, quand vous voulez.</h3>
+            <div class="device-grid">
+                
+                <div class="device-item">
+                    <i class="fas fa-tv device-icon"></i>
+                    <p>Smart TV</p>
+                    <p class="small-text">(Android, Fire Stick)</p>
+                </div>
+                
+                <div class="device-item">
+                    <i class="fas fa-laptop-code device-icon"></i>
+                    <p>Ordinateur</p>
+                    <p class="small-text">(PC & Mac)</p>
+                </div>
+                
+                <div class="device-item">
+                    <i class="fas fa-mobile-alt device-icon"></i>
+                    <p>Téléphone & Tablette</p>
+                    <p class="small-text">(iOS & Android)</p>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="feature-section">
+            <h3>Pourquoi le Pack Super Premium est le meilleur investissement ?</h3>
+            
+            <div class="feature-grid">
+                
+                <div class="feature-item">
+                    <i class="fas fa-gem feature-icon"></i>
+                    <div class="feature-text"><strong>DOUBLE ACCÈS :</strong><p>Vous avez à la fois Netflix/Disney+/Prime VOD ET les 5000 chaînes internationales (Canal+ inclus).</p></div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-sack-dollar feature-icon"></i>
+                    <div class="feature-text"><strong>Économie Maximale :</strong><p>La valeur réelle de ces services est bien plus haute. Vous économisez le plus en choisissant ce pack.</p></div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt feature-icon"></i>
+                    <div class="feature-text"><strong>Sécurité et Fiabilité :</strong><p>Accès stable pendant 12 mois garanti, avec support VIP dédié.</p></div>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-user-check feature-icon"></i>
+                    <div class="feature-text"><strong>Simplicité Totale :</strong><p>Un seul paiement, un seul accès. Fini de gérer les multiples abonnements.</p></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-detail">
+            <h3>Faites le choix du luxe. Obtenez TOUT pour 1 an.</h3>
+            
+            <a href="https://www.pay.moneyfusion.net/pack-ultime-netflix-vod-illimitee-toutes-les-chaines-canal-en-direct_1762280568969/" class="btn-buy-large">
+                J'ACHÈTE LE PACK TOUT INCLUS (7500 FCFA) 👑
+            </a>
+            
+            <a href="index.html" class="return-link">
+                Retour à la page d'accueil
+            </a>
+        </div>
+
+    </div>
+</body>
+</html>
